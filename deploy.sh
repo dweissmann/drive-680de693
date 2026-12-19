@@ -7,4 +7,4 @@ node build-playlist.js
 git add -A
 git commit -m "Update playlist" || { echo "Nothing to deploy."; exit 0; }
 git push
-echo "Pushed. Live in ~1 min at: TBD"
+echo "Pushed. Live in ~1 min at: https://dweissmann.github.io/drive-680de693/"
