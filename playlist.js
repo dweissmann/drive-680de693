@@ -15,5 +15,8 @@ window.TRACKS = [
   {"src":"audio/restart13.mp3"},
   {"src":"audio/restart14.mp3"},
   {"src":"audio/restart15.mp3"},
-  {"src":"audio/restart16.mp3"}
+  {"src":"audio/restart16.mp3"},
+  {"src":"audio/restart17.mp3"},
+  {"src":"audio/restart18.mp3"},
+  {"src":"audio/restart19.mp3"}
 ];
